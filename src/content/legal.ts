@@ -89,7 +89,7 @@ export const legal = {
 
   agb: {
     title: "Allgemeine Geschäftsbedingungen",
-    // Stand November 2026 (Fassung vom 19.11.2026) – identisch mit www.atex-media.de/agb. Teil A (Allgemein), B (Recruiting), C (Website), D (Neukundengewinnung)
+    // Stand 02.12.2026 – identisch mit www.atex-media.de/agb. Teil A (Allgemein), B (Recruiting), C (Website), D (Neukundengewinnung)
     blocks: [
       { type: "h2", text: "Teil A – Allgemeine Bestimmungen" },
       { type: "h3", text: "§ 1 Geltungsbereich" },
